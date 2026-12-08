@@ -1,0 +1,276 @@
+:root {
+    --bg: #f4f6fb;
+    --surface: #ffffff;
+    --surface-alt: #e9eef7;
+    --text: #161b26;
+    --text-muted: #556075;
+    --border: #d5dce8;
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --accent: #10b981;
+}
+
+body.dark {
+    --bg: #0d111a;
+    --surface: #161c2b;
+    --surface-alt: #1f273b;
+    --text: #f3f6fc;
+    --text-muted: #9aa6be;
+    --border: #2a344d;
+    --primary: #6366f1;
+    --primary-hover: #7c7ff5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    flex: 1;
+}
+
+/* Header */
+.site-header {
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 4%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+}
+
+.logo {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 600;
+    padding: 7px 14px;
+    border-radius: 8px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: var(--surface-alt);
+    color: var(--text);
+}
+
+.header-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-controls select,
+.header-controls button {
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background-color: var(--surface-alt);
+    color: var(--text);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.plan-badge {
+    background-color: rgba(16, 185, 129, 0.16);
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+/* Hero & Secciones */
+.hero {
+    text-align: center;
+    padding: 56px 16px 36px;
+}
+
+.hero h1 {
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+    margin-bottom: 12px;
+}
+
+.hero p,
+.subtitle {
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto 22px;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.section {
+    padding: 36px 0;
+}
+
+.section h1,
+.section h2 {
+    margin-bottom: 14px;
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-secondary {
+    background-color: var(--surface-alt);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+/* Filtros catálogo */
+.filters-bar {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.filters-bar input,
+.filters-bar select {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background-color: var(--surface);
+    color: var(--text);
+    font-size: 0.95rem;
+}
+
+.filters-bar input {
+    flex: 1;
+    min-width: 220px;
+}
+
+/* Grids de juegos y planes */
+.cards-grid,
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.card,
+.plan-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.tier-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+}
+
+.tier-starter {
+    background-color: rgba(16, 185, 129, 0.16);
+    color: #10b981;
+}
+
+.tier-pro {
+    background-color: rgba(99, 102, 241, 0.18);
+    color: #6366f1;
+}
+
+.tier-ultimate {
+    background-color: rgba(245, 158, 11, 0.18);
+    color: #f59e0b;
+}
+
+.card-meta {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.card-desc {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    flex: 1;
+}
+
+.plan-price {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.plan-features {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    flex: 1;
+}
+
+/* Popup de pago */
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0

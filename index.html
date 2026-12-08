@@ -1,11 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>NexusPlay - Inicio</title>
+    <link rel="stylesheet" href="./styles/style.css">
 </head>
-<body>
-    
+<body data-page="home">
+    <header class="site-header">
+        <a href="index.html" class="logo">NexusPlay</a>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active" data-es="Inicio" data-en="Home">Inicio</a>
+            <a href="catalog.html" data-es="Catálogo" data-en="Catalog">Catálogo</a>
+            <a href="pricing.html" data-es="Precios" data-en="Pricing">Precios</a>
+        </nav>
+
+        <div class="header-controls">
+            <span id="active-plan-badge" class="plan-badge" hidden></span>
+            <select id="lang-select" aria-label="Idioma">
+                <option value="es">ES</option>
+                <option value="en">EN</option>
+            </select>
+            <button id="theme-btn" type="button" title="Cambiar tema">🌙</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1 data-es="Tus videojuegos favoritos en una sola suscripción" data-en="Your favorite video games in one subscription">
+                Tus videojuegos favoritos en una sola suscripción
+            </h1>
+            <p data-es="Juega en PC, consola o en la nube sin permanencia. Elige tu plan y empieza hoy mismo." data-en="Play on PC, console, or cloud with no lock-in. Pick your plan and start today.">
+                Juega en PC, consola o en la nube sin permanencia. Elige tu plan y empieza hoy mismo.
+            </p>
+            <div class="hero-actions">
+                <a href="catalog.html" class="btn btn-secondary" data-es="Ver catálogo" data-en="View catalog">Ver catálogo</a>
+                <a href="pricing.html" class="btn btn-primary" data-es="Ver planes" data-en="See plans">Ver planes</a>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 data-es="Juegos destacados" data-en="Featured games">Juegos destacados</h2>
+            <div id="featured-games" class="cards-grid"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p data-es="NexusPlay © 2026 - Proyecto de suscripción de videojuegos" data-en="NexusPlay © 2026 - Video game subscription project">
+            NexusPlay © 2026 - Proyecto de suscripción de videojuegos
+        </p>
+    </footer>
+
+    <script type="module" src="./scripts/app.js"></script>
 </body>
 </html>
