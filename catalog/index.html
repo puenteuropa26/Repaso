@@ -4,25 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NexusPlay - Catálogo</title>
-    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="../styles/style.css">
 </head>
-<body data-page="catalog">
+<body data-page="catalog" data-base-path="../">
     <header class="site-header">
-        <a href="index.html" class="logo">NexusPlay</a>
+        <a href="../index.html" class="logo">NexusPlay</a>
 
         <nav class="nav-links">
-            <a href="index.html" data-es="Inicio" data-en="Home">Inicio</a>
-            <a href="catalog.html" class="active" data-es="Catálogo" data-en="Catalog">Catálogo</a>
-            <a href="pricing.html" data-es="Precios" data-en="Pricing">Precios</a>
+            <a href="../index.html" data-es="Inicio" data-en="Home">Inicio</a>
+            <a href="../catalog/index.html" class="active" data-es="Catálogo" data-en="Catalog">Catálogo</a>
+            <a href="../pricing/index.html" data-es="Precios" data-en="Pricing">Precios</a>
         </nav>
 
         <div class="header-controls">
             <span id="active-plan-badge" class="plan-badge" hidden></span>
-            <select id="lang-select" aria-label="Idioma">
+            <select id="lang-select" aria-label="Language">
                 <option value="es">ES</option>
                 <option value="en">EN</option>
             </select>
-            <button id="theme-btn" type="button" title="Cambiar tema">🌙</button>
+            <button id="theme-btn" type="button">🌙</button>
         </div>
     </header>
 
@@ -40,10 +40,10 @@
                 >
                 <select id="genre-filter">
                     <option value="all" data-es="Todos los géneros" data-en="All genres">Todos los géneros</option>
-                    <option value="Acción" data-es="Acción" data-en="Action">Acción</option>
-                    <option value="RPG" data-es="RPG" data-en="RPG">RPG</option>
-                    <option value="Terror" data-es="Terror" data-en="Horror">Terror</option>
-                    <option value="Supervivencia" data-es="Supervivencia" data-en="Survival">Supervivencia</option>
+                    <option value="action" data-es="Acción" data-en="Action">Acción</option>
+                    <option value="rpg" data-es="RPG" data-en="RPG">RPG</option>
+                    <option value="horror" data-es="Terror" data-en="Horror">Terror</option>
+                    <option value="survival" data-es="Supervivencia" data-en="Survival">Supervivencia</option>
                 </select>
             </div>
 
@@ -57,6 +57,6 @@
         </p>
     </footer>
 
-    <script type="module" src="./scripts/app.js"></script>
+    <script type="module" src="../scripts/app.js"></script>
 </body>
 </html>

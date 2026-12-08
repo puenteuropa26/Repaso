@@ -4,25 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NexusPlay - Inicio</title>
-    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="styles/style.css">
 </head>
-<body data-page="home">
+<body data-page="home" data-base-path="">
     <header class="site-header">
         <a href="index.html" class="logo">NexusPlay</a>
 
         <nav class="nav-links">
             <a href="index.html" class="active" data-es="Inicio" data-en="Home">Inicio</a>
-            <a href="catalog.html" data-es="Catálogo" data-en="Catalog">Catálogo</a>
-            <a href="pricing.html" data-es="Precios" data-en="Pricing">Precios</a>
+            <a href="catalog/index.html" data-es="Catálogo" data-en="Catalog">Catálogo</a>
+            <a href="pricing/index.html" data-es="Precios" data-en="Pricing">Precios</a>
         </nav>
 
         <div class="header-controls">
             <span id="active-plan-badge" class="plan-badge" hidden></span>
-            <select id="lang-select" aria-label="Idioma">
+            <select id="lang-select" aria-label="Language">
                 <option value="es">ES</option>
                 <option value="en">EN</option>
             </select>
-            <button id="theme-btn" type="button" title="Cambiar tema">🌙</button>
+            <button id="theme-btn" type="button">🌙</button>
         </div>
     </header>
 
@@ -35,8 +35,8 @@
                 Juega en PC, consola o en la nube sin permanencia. Elige tu plan y empieza hoy mismo.
             </p>
             <div class="hero-actions">
-                <a href="catalog.html" class="btn btn-secondary" data-es="Ver catálogo" data-en="View catalog">Ver catálogo</a>
-                <a href="pricing.html" class="btn btn-primary" data-es="Ver planes" data-en="See plans">Ver planes</a>
+                <a href="catalog/index.html" class="btn btn-secondary" data-es="Ver catálogo" data-en="View catalog">Ver catálogo</a>
+                <a href="pricing/index.html" class="btn btn-primary" data-es="Ver planes" data-en="See plans">Ver planes</a>
             </div>
         </section>
 
@@ -52,6 +52,6 @@
         </p>
     </footer>
 
-    <script type="module" src="./scripts/app.js"></script>
+    <script type="module" src="scripts/app.js"></script>
 </body>
 </html>

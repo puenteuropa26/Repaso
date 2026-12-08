@@ -2,12 +2,13 @@
   {
     "id": 1,
     "title": "Grand Theft Auto VI (GTA 6)",
+    "genre": "action",
     "genreEs": "Acción",
     "genreEn": "Action",
     "platform": "Consola / Cloud",
     "year": 2026,
     "rating": 4.9,
-    "tier": "Ultimate",
+    "tier": "ultimate",
     "featured": true,
     "descriptionEs": "Regresa a Vice City en el mundo abierto más ambicioso de Rockstar.",
     "descriptionEn": "Return to Vice City in Rockstar's most ambitious open world."
@@ -15,12 +16,13 @@
   {
     "id": 2,
     "title": "Hogwarts Legacy",
+    "genre": "rpg",
     "genreEs": "RPG",
     "genreEn": "RPG",
     "platform": "PC / Consola",
     "year": 2023,
     "rating": 4.8,
-    "tier": "Pro",
+    "tier": "pro",
     "featured": true,
     "descriptionEs": "Vive tu propia aventura como estudiante de magia en Hogwarts en el siglo XIX.",
     "descriptionEn": "Live your own adventure as a magic student at 19th-century Hogwarts."
@@ -28,12 +30,13 @@
   {
     "id": 3,
     "title": "Phasmophobia",
+    "genre": "horror",
     "genreEs": "Terror",
     "genreEn": "Horror",
     "platform": "PC / Consola",
     "year": 2020,
     "rating": 4.8,
-    "tier": "Starter",
+    "tier": "starter",
     "featured": true,
     "descriptionEs": "Investiga lugares encantados en cooperativo para identificar fantasmas.",
     "descriptionEn": "Investigate haunted locations in co-op to identify ghost types."
@@ -41,12 +44,13 @@
   {
     "id": 4,
     "title": "The Elder Scrolls V: Skyrim",
+    "genre": "rpg",
     "genreEs": "RPG",
     "genreEn": "RPG",
     "platform": "PC / Cloud",
     "year": 2011,
     "rating": 4.9,
-    "tier": "Starter",
+    "tier": "starter",
     "featured": false,
     "descriptionEs": "Conviértete en el Sangre de Dragón y explora libremente la región de Skyrim.",
     "descriptionEn": "Become the Dragonborn and freely explore the vast province of Skyrim."
@@ -54,12 +58,13 @@
   {
     "id": 5,
     "title": "Watch Dogs: Legion",
+    "genre": "action",
     "genreEs": "Acción",
     "genreEn": "Action",
     "platform": "PC / Consola",
     "year": 2020,
     "rating": 4.3,
-    "tier": "Pro",
+    "tier": "pro",
     "featured": false,
     "descriptionEs": "Recluta y controla a cualquier ciudadano de Londres para liberar la ciudad.",
     "descriptionEn": "Recruit and play as anyone in London to build a resistance."
@@ -67,12 +72,13 @@
   {
     "id": 6,
     "title": "Sons of the Forest",
+    "genre": "survival",
     "genreEs": "Supervivencia",
     "genreEn": "Survival",
     "platform": "PC",
     "year": 2024,
     "rating": 4.6,
-    "tier": "Pro",
+    "tier": "pro",
     "featured": false,
     "descriptionEs": "Sobrevive, construye refugios y descubre secretos en una isla hostil.",
     "descriptionEn": "Survive, build shelters, and uncover secrets on a hostile island."
@@ -80,12 +86,13 @@
   {
     "id": 7,
     "title": "Rust",
+    "genre": "survival",
     "genreEs": "Supervivencia",
     "genreEn": "Survival",
     "platform": "PC / Consola",
     "year": 2018,
     "rating": 4.5,
-    "tier": "Starter",
+    "tier": "starter",
     "featured": false,
     "descriptionEs": "Recolecta recursos, fabrica armas y defiende tu base en multijugador.",
     "descriptionEn": "Gather resources, craft gear, and defend your base in multiplayer."
