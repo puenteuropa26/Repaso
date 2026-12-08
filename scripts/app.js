@@ -2,6 +2,7 @@ import { Game } from './types/games.js';
 import { Plan } from './types/plans.js';
 import { ThemeManager } from './types/theme.js';
 import { LanguageManager } from './types/language.js';
+import { PaymentModal } from './types/payment.js';
 
 class Main {
     constructor() {
@@ -12,6 +13,10 @@ class Main {
 
         this.theme = new ThemeManager('theme-btn');
         this.language = new LanguageManager('lang-select', () => this.RenderPage());
+        this.payment = new PaymentModal((planId) => {
+            this.activePlan = planId;
+            this.RenderPage();
+        });
     }
 
     async Initialize() {
@@ -97,7 +102,7 @@ class Main {
         holder.innerHTML = '';
         this.plans.forEach((plan) => {
             plan.Render(holder, this.language.lang, this.activePlan, (selectedPlan) => {
-                alert(`Plan seleccionado: ${selectedPlan.name}`);
+                this.payment.Open(selectedPlan, this.language.lang);
             });
         });
     }
