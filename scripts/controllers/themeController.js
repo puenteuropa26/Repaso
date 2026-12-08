@@ -1,23 +1,23 @@
-export class ThemeManager {
+export class ThemeController {
     constructor(buttonId) {
         this.button = document.getElementById(buttonId);
         this.isDark = localStorage.getItem('nexus_theme') === 'dark';
     }
 
-    Init() {
-        this.Apply();
+    initialize() {
+        this.apply();
         if (this.button) {
-            this.button.addEventListener('click', () => this.Toggle());
+            this.button.addEventListener('click', () => this.toggle());
         }
     }
 
-    Toggle() {
+    toggle() {
         this.isDark = !this.isDark;
         localStorage.setItem('nexus_theme', this.isDark ? 'dark' : 'light');
-        this.Apply();
+        this.apply();
     }
 
-    Apply() {
+    apply() {
         document.body.classList.toggle('dark', this.isDark);
         if (this.button) {
             this.button.textContent = this.isDark ? '☀️' : '🌙';
