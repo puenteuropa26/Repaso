@@ -1,0 +1,35 @@
+[
+  {
+    "id": "starter",
+    "name": "Starter Pass",
+    "price": 7.99,
+    "descEs": "Acceso a los títulos esenciales del catálogo en PC y consola.",
+    "descEn": "Access to essential catalog titles on PC and console.",
+    "feature1Es": "Juegos Starter incluidos",
+    "feature1En": "Starter games included",
+    "feature2Es": "Guardado en la nube",
+    "feature2En": "Cloud saves"
+  },
+  {
+    "id": "pro",
+    "name": "Pro Pass",
+    "price": 12.99,
+    "descEs": "Incluye juegos Starter y Pro con juego en la nube sin descargas.",
+    "descEn": "Includes Starter and Pro games plus instant cloud gaming.",
+    "feature1Es": "Juegos Starter + Pro",
+    "feature1En": "Starter + Pro games",
+    "feature2Es": "Cloud Gaming 1440p",
+    "feature2En": "1440p Cloud Gaming"
+  },
+  {
+    "id": "ultimate",
+    "name": "Ultimate Pass",
+    "price": 17.99,
+    "descEs": "Acceso total al catálogo, estrenos como GTA 6 y calidad 4K.",
+    "descEn": "Full catalog access, Day One hits like GTA 6, and 4K quality.",
+    "feature1Es": "Todo el catálogo (incl. GTA 6)",
+    "feature1En": "Full catalog (incl. GTA 6)",
+    "feature2Es": "Streaming 4K + 4 dispositivos",
+    "feature2En": "4K streaming + 4 devices"
+  }
+]
