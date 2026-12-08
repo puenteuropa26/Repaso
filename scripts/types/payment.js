@@ -91,6 +91,7 @@ export class PaymentModal {
             : `Tu plan ${plan.name} ya está activo.`;
         this.backdrop.querySelector('#pay-done').textContent = en ? 'Close' : 'Cerrar';
 
+        this.backdrop.querySelector('#pay-form').reset();
         this.backdrop.querySelector('#pay-error').textContent = '';
         this.backdrop.querySelector('#pay-form').hidden = false;
         this.backdrop.querySelector('#pay-success').hidden = true;
@@ -110,10 +111,15 @@ export class PaymentModal {
         const cvv = this.backdrop.querySelector('#pay-cvv').value.trim();
         const errorEl = this.backdrop.querySelector('#pay-error');
 
-        if (name.length < 2 || !email.includes('@') || !/^\d{16}$/.test(card) || !/^\d{2}\/\d{2}$/.test(exp) || !/^\d{3}$/.test(cvv)) {
+        const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        const validCard = /^\d{16}$/.test(card);
+        const validExp = /^(0[1-9]|1[0-2])\/\d{2}$/.test(exp);
+        const validCvv = /^\d{3}$/.test(cvv);
+
+        if (name.length < 2 || !validEmail || !validCard || !validExp || !validCvv) {
             errorEl.textContent = en
-                ? 'Please check the card details (16 digits, MM/YY, 3-digit CVV).'
-                : 'Revisa los datos (16 dígitos de tarjeta, MM/AA y CVV de 3 dígitos).';
+                ? 'Please fill in all fields correctly (valid email, 16-digit card, MM/YY, 3-digit CVV).'
+                : 'Rellena todos los datos correctamente (correo válido, 16 dígitos, MM/AA y CVV de 3 dígitos).';
             return;
         }
 
